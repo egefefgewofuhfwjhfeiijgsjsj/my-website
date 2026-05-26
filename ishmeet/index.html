@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>I'm Sorry Ishu</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#ffe6ee,#fff5f7);
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:20px;
+      color:#333;
+    }
+
+    .container{
+      width:100%;
+      max-width:850px;
+      background:white;
+      border-radius:25px;
+      padding:40px;
+      box-shadow:0 10px 35px rgba(0,0,0,0.1);
+      animation:fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(20px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    h1{
+      text-align:center;
+      font-size:3rem;
+      color:#ff4f81;
+      margin-bottom:10px;
+    }
+
+    .subtitle{
+      text-align:center;
+      color:#777;
+      margin-bottom:35px;
+      font-size:1.1rem;
+    }
+
+    .section{
+      background:#fff7f9;
+      padding:25px;
+      border-radius:20px;
+      margin-bottom:25px;
+      transition:0.3s;
+    }
+
+    .section:hover{
+      transform:translateY(-3px);
+    }
+
+    .section h2{
+      color:#ff4f81;
+      margin-bottom:15px;
+    }
+
+    .section p{
+      line-height:1.8;
+      color:#444;
+    }
+
+    .memory-list{
+      padding-left:20px;
+      line-height:1.8;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap:15px;
+      margin-top:15px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:18px;
+      transition:0.3s;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .gallery img:hover{
+      transform:scale(1.03);
+    }
+
+    .button-area{
+      text-align:center;
+      margin-top:30px;
+    }
+
+    button{
+      background:#ff4f81;
+      color:white;
+      border:none;
+      padding:14px 28px;
+      border-radius:30px;
+      font-size:1rem;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#ff2f68;
+      transform:scale(1.05);
+    }
+
+    .hidden-message{
+      display:none;
+      margin-top:20px;
+      font-size:1.1rem;
+      color:#ff4f81;
+      animation:fadeIn 1s ease;
+    }
+
+    footer{
+      text-align:center;
+      margin-top:35px;
+      color:#888;
+      font-size:0.9rem;
+    }
+
+    @media(max-width:600px){
+
+      .container{
+        padding:25px;
+      }
+
+      h1{
+        font-size:2.2rem;
+      }
+
+      .gallery img{
+        height:180px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>I'm Sorry Ishu</h1>
+
+    <p class="subtitle">
+      I made this because you matter to me.
+    </p>
+
+    <div class="section">
+
+      <h2>What I Want To Say</h2>
+
+      <p>
+        Hey Ishu,<br><br>
+
+        Sorry yaawr pls mujhe maaf kardo.
+        I know maine tumhe bohot zyada angry kar diya and I am really really sorry for that.
+        I was just not in a good mood that day, but that still doesn’t justify how I acted.
+        You didn’t deserve that from me.<br><br>
+
+        I genuinely care about you and I never wanted to hurt you.
+        I just hope you can forgive me whenever you feel ready.
+      </p>
+
+    </div>
+
+    <div class="section">
+
+      <h2>Things I Appreciate About You ❤️</h2>
+
+      <ul class="memory-list">
+        <li>Your smile genuinely makes my day better.</li>
+        <li>You always make conversations feel easy.</li>
+        <li>You are one of the few people I truly care about.</li>
+        <li>You deserve kindness, patience and honesty.</li>
+      </ul>
+
+    </div>
+
+    <div class="section">
+
+      <h2>Some Memories ❤️</h2>
+
+      <div class="gallery">
+
+        <img src="pic1.jpg.jpeg" alt="Memory 1">
+        <img src="pic2.jpg.jpeg" alt="Memory 2">
+        <img src="pic3.jpg.jpeg" alt="Memory 3">
+
+      </div>
+
+    </div>
+
+    <div class="section">
+
+      <h2>What I’ll Do Better</h2>
+
+      <p>
+        I’ll think more before reacting, communicate properly and won't make you upset
+      </p>
+
+    </div>
+
+    <div class="button-area">
+
+      <button onclick="showMessage()">
+        Click If You’re Slightly Less Mad At Me :)
+      </button>
+
+      <div class="hidden-message" id="message">
+        Thank you for at least reading this ❤️
+      </div>
+
+    </div>
+
+    <footer>
+      Made with honesty (and a little nervousness).
+    </footer>
+
+  </div>
+
+  <script>
+
+    function showMessage(){
+      document.getElementById("message").style.display = "block";
+    }
+
+  </script>
+
+</body>
+</html>
